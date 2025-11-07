@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+    <title>Form Elements Demo</title>
+    <style>
+        *{
+            background-color: lightgray;
+        }
+        
+        .buttons input[type="submit"] {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        .buttons input[type="reset"] {
+            background-color: red;
+            color: white;
+            cursor: pointer;
+        }
+
+        .buttons input[type="button"] {
+            background-color: orange;
+            color: white;
+            cursor: pointer;
+        }
+        nav {
+    background-color: #caeb0f; 
+    padding: 10px;
+    width: 100%;
+    display: block;
+}
+     nav a {
+    text-decoration: none;    
+      
+  }
+    </style>
+</head>
+<body>
+    <center><h1>Welcome to My Portfolio</h1></center>
+    <nav>
+  <a href="#personal-info">Personal Information</a>
+  <a href="#preference">Preference</a>
+  <a href="#additional-info">Additional Info</a>
+</nav>
+
+    <form action="#" methof="get">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label>Full Name:</label><br/>
+            <input type="text" id="fname" name="frame" placeholder="Enter your Full Name" required/><br/>
+            <label>Email:</label><br/>
+            <input type="email" id="email" name="email" placeholder="Eneter email Ex:email@gmail.com" required/><br/>
+            <label> Password:</label><br/>
+            <input type="password" ig="name" name="password" placeholder="must contains  captials and numbers combination" required/><br/>
+            <label>DOB:</label><br/>
+            <input type="date" id="dob" name="dob" placeholder="select your DOb"><br/>
+            <label>Website URL:</label><br/>
+            <input type="url" id="wurl" name="wurl" placeholder="Enter website url required/"><br/>
+
+
+        </fieldset>
+        <fieldset>
+            <legend>
+                Prefrences
+            </legend>
+              <label>Select Gender:</label><br/>
+                <label>Male</label>
+            <input type="radio" id="male" name="Gender">
+             <label>Female</label>
+            <input type="radio" id="female" name="Gender"><br/>
+            <label>Languages:</label><br/>
+            <label>Telugu</label>
+            <input type="checkbox" id="Languages"name="Languages"/>
+             <label>English</label>
+            <input type="checkbox" id="Languages"name="Languages"/>
+             <label>Hindi</label>
+            <input type="checkbox" id="Languages"name="Languages"/>
+             <label>Urdu</label>
+            <input type="checkbox" id="Languages"name="Languages"/><br/>
+            <label>Select Country</label>
+            <select id="country">
+                <option value=" ">Select Country</option>
+                <option value="India">India</option>
+                <option value="Usa">USA</option>
+                <option value="England">England</option>
+                <option value="Africa">Africa</option>
+                <option value="France">France</option>
+
+            </select><br/>
+            <label>About ME:</label>
+            <textarea id="aboutme" name="aboutme" rows="5" placeholder="give indroducion"required></textarea>
+
+
+
+
+        </fieldset>
+        <fieldset>
+            <legend>Additional Information
+            </legend>
+            <label>Upload file:</label>
+            <input type="file" id="file" name="file" accept=".pdf"><br/><br/>
+           <center><div class="buttons">
+                <input type="submit" value="submit">
+                <input type="reset" value="Reset">
+                <input type="button" value="Onclick" onclick="alert('Click me')">
+            </div></center>
+        </fieldset>
+    </form>
+</body>
+</html>
